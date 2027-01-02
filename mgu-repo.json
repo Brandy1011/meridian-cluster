@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "id": "meridian_tc",
+      "kind": "app",
+      "title": "Meridian仪表主题",
+      "description": "iDrive 7 中文仪表，支持 WOC、音乐卡片和动态歌词。已知问题：行驶结束后，转速表附近偶尔会出现小黑框。",
+      "version": "0.3.95",
+      "path": "apps/meridian_tc",
+      "icon": "icon.png",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.10.0",
+        "waze-on-cluster": "0.18.0"
+      },
+      "uninstallable": true,
+      "build": {
+        "node": "tools/copy_package.js",
+        "args": [
+          "{id}",
+          "{version}"
+        ]
+      },
+      "shared": [
+        "meridian_tc@0.3.95.tgz"
+      ]
+    }
+  ]
+}
