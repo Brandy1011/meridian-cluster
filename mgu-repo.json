@@ -6,7 +6,7 @@
       "kind": "app",
       "title": "Meridian仪表主题",
       "description": "iDrive 7 中文仪表，支持 WOC、音乐卡片和动态歌词。已知问题：行驶结束后，转速表附近偶尔会出现小黑框。",
-      "version": "0.3.95",
+      "version": "0.3.96",
       "path": "apps/meridian_tc",
       "icon": "icon.png",
       "mguHmi": [
@@ -25,7 +25,7 @@
         ]
       },
       "shared": [
-        "meridian_tc@0.3.95.tgz"
+        "meridian_tc@0.3.96.tgz"
       ]
     }
   ]
